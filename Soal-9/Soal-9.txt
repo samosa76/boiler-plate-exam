@@ -1,0 +1,3 @@
+1. Pada project yang sudah di clone/download di soal 9 buat lah sebuah navbar seperti pada soal nomor 7
+2. Setiap menu pada navbar dapat di klik untuk mengarah ke halaman masing-masing 
+3. Lakukan record layar dan masukan hasil kedalam folder Hasil Rekaman

@@ -1,0 +1,6 @@
+Step for no 8
+
+0. Clone atau download project dari link gituhub berikut github
+1. Ubah nama menjadi nama kalian
+2. Jalankan aplikasi yang sudah di download dan screenshoot
+3. masukan hasil screenshoot kedalam folder Screenshoot Jawaban
